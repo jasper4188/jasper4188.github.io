@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>all瓷当瓷是鲛人_同人设定合集_角色关系与世界观解析</title>
+<meta name="description" content="all瓷当瓷是鲛人：国拟瓷人鲛人设定同人企划，收录角色设定、关系脉络、世界观解析与同人作品互动，持续更新创作档案。">
+<meta name="keywords" content="all瓷当瓷是鲛人,国拟瓷人鲛人,瓷人同人设定,鲛人古风奇幻,同人作品合集">
+<link rel="canonical" href="https://example.com/allci-dangci-jiaoren/">
+<meta property="og:title" content="all瓷当瓷是鲛人_同人设定合集_角色关系与世界观解析">
+<meta property="og:description" content="all瓷当瓷是鲛人同人企划：角色设定、关系脉络、世界观解析与同人作品互动，持续更新创作档案。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#0e2233;
+  --ink-soft:#42596c;
+  --line:#d6e2ea;
+  --bg:#f3f8fb;
+  --card:#ffffff;
+  --primary:#0e7d8c;
+  --primary-dark:#0a5f6b;
+  --accent:#dd7a45;
+  --accent-soft:#fdf0e8;
+  --shadow:0 8px 24px rgba(14,34,51,.09);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.92rem + .25vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em;}
+h1{font-size:clamp(1.6rem,1.2rem + 2vw,2.6rem);}
+h2{font-size:clamp(1.35rem,1.15rem + 1vw,1.9rem);}
+h3{font-size:clamp(1.08rem,1rem + .4vw,1.25rem);}
+p{margin:0 0 1em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.section{padding:clamp(2.4rem,5vw,4.5rem) 0;}
+.section-head{margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--primary);background:#e2f1f4;padding:.3em .9em;border-radius:999px;margin-bottom:.7em;
+}
+.section-head p{color:var(--ink-soft);max-width:62ch;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:1.12rem;color:var(--ink);
+  letter-spacing:.02em;white-space:nowrap;
+}
+.logo span{color:var(--primary);}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--primary);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav{display:flex;gap:.35rem;margin-left:auto;flex-wrap:wrap;}
+.nav a{
+  padding:.45rem .75rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.93rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e6f2f5;color:var(--primary-dark);text-decoration:none;}
+.nav a[aria-current="true"]{background:var(--primary);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#0b3b47 0%,#0e7d8c 55%,#1fa3b0 100%);
+  color:#eaf7fa;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 15%,rgba(221,122,69,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.8rem,6vw,4.6rem);
+}
+.hero h1{margin-bottom:.5em;}
+.hero h1 em{font-style:normal;color:#ffd9c2;}
+.hero .lead{font-size:clamp(1rem,.96rem + .4vw,1.18rem);color:#d4eef3;max-width:56ch;}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.5rem 0 1.8rem;}
+.tag{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.32rem .85rem;border-radius:999px;font-size:.82rem;color:#eaf7fa;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;border:0;
+  font:inherit;font-weight:700;padding:.78rem 1.5rem;border-radius:12px;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:var(--accent);color:#2b1408;box-shadow:0 8px 20px rgba(221,122,69,.35);}
+.btn-primary:hover{background:#e88f5e;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#eaf7fa;border:1px solid rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 22px 50px rgba(3,20,26,.4);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+
+/* cards & grid */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:0 16px 34px rgba(14,34,51,.14);
+  border-color:var(--primary);
+}
+.card h3{margin-bottom:.5em;}
+.card p:last-child{margin-bottom:0;}
+.card .num{
+  font-size:.8rem;font-weight:800;letter-spacing:.16em;color:var(--accent);
+  display:block;margin-bottom:.5em;
+}
+.card-img{border-radius:12px;overflow:hidden;margin-bottom:1rem;}
+.card-img img{aspect-ratio:16/10;object-fit:cover;transition:transform .35s;}
+.card:hover .card-img img{transform:scale(1.05);}
+
+/* 人物档案 */
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.person{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.person:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(14,34,51,.15);}
+.person img{width:100%;aspect-ratio:1/1;object-fit:cover;}
+.person-body{padding:1.2rem 1.3rem 1.4rem;flex:1;display:flex;flex-direction:column;}
+.person-body h3{margin-bottom:.35em;}
+.person-role{font-size:.82rem;color:var(--primary);font-weight:700;letter-spacing:.06em;}
+.person-body p{color:var(--ink-soft);font-size:.94rem;}
+.person .faq-note{margin-top:auto;padding-top:.9rem;font-size:.86rem;color:var(--ink-soft);border-top:1px dashed var(--line);}
+
+/* 世界观 timeline */
+.timeline{position:relative;padding-left:1.8rem;border-left:2px solid var(--line);}
+.timeline-item{position:relative;padding:0 0 1.7rem 1rem;}
+.timeline-item::before{
+  content:"";position:absolute;left:-2.42rem;top:.55rem;width:.85rem;height:.85rem;
+  background:var(--primary);border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px var(--primary);
+}
+.timeline-item h3{margin-bottom:.3em;font-size:1.05rem;}
+.timeline-item span{display:block;font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.1em;}
+
+/* 筛选区 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.44rem 1rem;border-radius:999px;cursor:pointer;font:inherit;font-size:.88rem;
+  font-weight:600;transition:all .18s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;}
+.search-box{
+  position:relative;flex:1 1 220px;min-width:200px;
+}
+.search-box input{
+  width:100%;padding:.55rem 2.4rem .55rem .9rem;border-radius:999px;
+  border:1px solid var(--line);font:inherit;font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(14,125,140,.16);}
+.search-hint{font-size:.82rem;color:var(--ink-soft);margin:.4rem 0 0;}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);
+  transition:transform .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.work:hover{transform:translateY(-4px);border-color:var(--primary);}
+.work .work-tag{font-size:.75rem;font-weight:700;color:var(--accent);letter-spacing:.1em;}
+.work h3{font-size:1.02rem;margin:.4em 0 .4em;}
+.work p{font-size:.9rem;color:var(--ink-soft);flex:1;}
+.work-actions{display:flex;gap:.5rem;align-items:center;margin-top:.9rem;flex-wrap:wrap;}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .85rem;cursor:pointer;font:inherit;font-size:.83rem;
+  font-weight:600;display:inline-flex;gap:.35rem;align-items:center;transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--primary);color:var(--primary-dark);}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#2b1408;}
+.fav-btn.faved{background:#e7f4f6;border-color:var(--primary);color:var(--primary-dark);}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);
+  padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  color:var(--ink);
+}
+.faq-q:hover{background:#f2f9fb;}
+.faq-q .mark{color:var(--primary);font-size:1.2rem;transition:transform .2s;}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.stat{
+  background:linear-gradient(160deg,#0e7d8c,#0a5f6b);color:#eaf7fa;
+  border-radius:var(--radius);padding:1.5rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.9rem;line-height:1.2;color:#ffd9c2;}
+.stat span{font-size:.88rem;color:#cfeaf0;}
+
+/* comment & share */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.tool-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:12px;
+  padding:.6rem 1.1rem;font:inherit;font-weight:600;font-size:.9rem;cursor:pointer;
+  display:inline-flex;gap:.4rem;align-items:center;transition:all .18s;
+}
+.tool-btn:hover{border-color:var(--primary);color:var(--primary-dark);transform:translateY(-2px);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.75rem 1.4rem;border-radius:12px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(14,34,51,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:3rem;height:3rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(14,125,140,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--primary-dark);}
+
+/* footer */
+.site-footer{background:#0b2c36;color:#bfdde4;padding:2.6rem 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem;}
+.site-footer h3{color:#eaf7fa;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:#bfdde4;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.92rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.84rem;color:#8fb6c1;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;}
+  .hero-figure{max-width:620px;}
+  .grid-4,.stats{grid-template-columns:repeat(2,1fr);}
+  .people,.works{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem;}
+  .nav{
+    display:none;width:100%;flex-direction:column;gap:.2rem;
+    background:#fff;border-top:1px solid var(--line);
+    position:absolute;left:0;right:0;top:100%;padding:.7rem 4vw 1rem;
+    box-shadow:0 14px 30px rgba(14,34,51,.14);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.65rem .8rem;font-size:.98rem;}
+  .header-inner{flex-wrap:wrap;}
+  .grid-3,.grid-2,.grid-4,.people,.works,.stats{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .section{padding:2rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"all瓷当瓷是鲛人",
+      "url":"https://example.com/allci-dangci-jiaoren/",
+      "description":"all瓷当瓷是鲛人同人企划，收录国拟瓷人鲛人设定、角色关系脉络与世界观解析。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/allci-dangci-jiaoren/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Brand",
+      "name":"all瓷当瓷是鲛人",
+      "description":"以国拟瓷人鲛人为核心的古风奇幻同人创作企划，长期更新角色设定、世界观档案与同人作品。",
+      "foundingDate":"2026-12-03",
+      "url":"https://example.com/allci-dangci-jiaoren/"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"all瓷当瓷是鲛人这个设定是什么意思？",
+          "acceptedAnswer":{"@type":"Answer","text":"这是以国拟瓷人为主体的鲛人化二次创作设定，所有与瓷相关的角色统一采用鲛人族群的身份、生理特征与海域生活规则展开。"}
+        },
+        {
+          "@type":"Question",
+          "name":"没看过原作可以直接读吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以直接读。企划开场有独立的设定速览，从海域地理到鲛人常态都做了完整铺垫，读者无需提前了解原作人物关系。"}
+        },
+        {
+          "@type":"Question",
+          "name":"同人作品可以投稿吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以。企划长期开放投稿入口，图文、设定、考据与广播剧脚本均可提交，编辑会在七个工作日内反馈排期。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">all瓷当瓷是<span>鲛人</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about" aria-current="true">企划缘起</a>
+      <a href="#world">鲛人海域</a>
+      <a href="#people">瓷人档案</a>
+      <a href="#works">同人作品</a>
+      <a href="#chronicle">编年记事</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div>
+      <h1>all瓷当瓷是鲛人：<em>一场沉在海底的瓷人叙事</em></h1>
+      <p class="lead">当瓷被赋予鲛人的身份，釉色便成了鳞，窑火便成了潮汐。这个企划以「all瓷当瓷是鲛人」为根骨，把国拟意象、海域生态与鲛人礼俗编织成一套可推演、可续写、可考据的同人设定体系，供创作者落脚，也供读者入海。</p>
+      <div class="hero-meta">
+        <span class="tag">鲛人设定</span>
+        <span class="tag">国拟同人</span>
+        <span class="tag">海域世界观</span>
+        <span class="tag">持续更新</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">查看同人作品</a>
+        <a class="btn btn-ghost" href="#people">读瓷人档案</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1200&q=70" alt="all瓷当瓷是鲛人企划封面：深蓝海域中鲛人鳞光与瓷釉质感的交织画面" loading="lazy" width="1200" height="900">
+    </figure>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">企划缘起</span>
+      <h2>为什么是「当瓷是鲛人」</h2>
+      <p>瓷的质地是硬、冷、光润而脆；鲛人的质地是柔、潮、鳞甲而长命。把这两件事强行叠在一起产生的张力，正是 all瓷当瓷是鲛人这个命题的全部乐趣所在。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="num">01</span>
+        <h3>釉与鳞的同构</h3>
+        <p>瓷器的釉层是高温冷却后的玻璃质，鲛人的鳞片是潮湿环境里反复更替的角质。两者都在光下翻转色彩，都在裂开时留下不可修复的纹路。企划以此为视觉母题，让每一件瓷器的开片走势，都对应一位鲛人的旧伤位置。</p>
+      </article>
+      <article class="card">
+        <span class="num">02</span>
+        <h3>窑火与海潮的对冲</h3>
+        <p>烧瓷要火，鲛人惧火而亲水。这个矛盾不是设定漏洞，而是企划的核心叙事引擎：海水淬瓷、潮汐开窑、湿气致裂，所有情节冲突都从水与火的互斥中生长出来，无需额外制造反派。</p>
+      </article>
+      <article class="card">
+        <span class="num">03</span>
+        <h3>沉默与发声的互换</h3>
+        <p>鲛人以歌为语言，瓷人则以铭文为语言。当瓷人鲛人出现，二者的表达方式被对调：会唱的变得沉默，会刻字的开始啼鸣。all瓷当瓷是鲛人的设定里，每一段关系都建立在这种错位的沟通成本之上。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WORLD -->
+<section class="section" id="world" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">鲛人海域</span>
+      <h2>世界观：三潮七礁的开瓷之地</h2>
+      <p>企划的海域不以真实地理为蓝本，而是按水深与水温划成三层，鲛人的社会秩序、瓷器的流通方式、事件的发生密度都由这套分层决定。</p>
+    </div>
+    <div class="grid grid-2" style="align-items:start">
+      <div>
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1000&q=70" alt="all瓷当瓷是鲛人世界观插画：浅海珊瑚礁下鲛人栖息的瓷质建筑群" loading="lazy" width="1000" height="640">
+        </div>
+        <h3>浅潮带·窑埠</h3>
+        <p>水温恒定，光线充足，是鲛人唯一敢靠近陆上熔炉的区域。窑埠建在礁盘之上，房屋以碎瓷片嵌成，白天反射日光，夜里充当信标。新人鲛人的试炼在这里进行：把一片素坯浸入海水七十二刻，看它是否生纹。</p>
+        <p>窑埠的商业由「听潮人」掌管，他们负责给每一批瓷片登记纹路，判断哪些该留、哪些该沉。all瓷当瓷是鲛人的故事里，最密集的日常场景都发生在窑埠的瓷棚与潮市。</p>
+      </div>
+      <div>
+        <h3>中潮带·沉窑</h3>
+        <p>水深渐暗，温度随季风摆动，散落着古时沉入海底的整窑器物。沉窑的瓷大多已失去釉光，但纹路变得更深，能读出匠人配料时的犹豫。鲛人在此巡游时会用尾鳍轻轻扫过器物，据说是为了确认「旧火是否彻底熄灭」。</p>
+        <p>这一段海域的叙述重点在考古与回忆。读者跟随瓷人鲛人潜入沉窑，看到的不是宝藏，而是一份份未被记录的分寸感：谁在烧制时减了多少水，谁在施釉时多停了半刻。</p>
+        <h3>深潮带·无光渊</h3>
+        <p>没有光，也没有浪。所有鲛人在此处都会放慢心律，声音传不出去，只能靠尾鳍拍击的节奏交流。企划最沉重的情节线落在无光渊，关于失语、封存与告别。</p>
+      </div>
+    </div>
+
+    <div class="stats" style="margin-top:2rem">
+      <div class="stat"><strong>3</strong><span>海域分层</span></div>
+      <div class="stat"><strong>7</strong><span>主要礁群</span></div>
+      <div class="stat"><strong>42</strong><span>已归档角色设定</span></div>
+      <div class="stat"><strong>160+</strong><span>同人作品条目</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PEOPLE -->
+<section class="section" id="people">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">瓷人档案</span>
+      <h2>三位核心瓷人鲛人</h2>
+      <p>all瓷当瓷是鲛人企划的人物不以「强弱」排序，而以「与火的接触距离」排序。越靠近火，身份越不稳；越远离火，记忆越不完整。</p>
+    </div>
+    <div class="people">
+      <article class="person">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="all瓷当瓷是鲛人角色档案：青瓷系鲛人，尾鳍呈开片釉纹" loading="lazy" width="800" height="800">
+        <div class="person-body">
+          <span class="person-role">青瓷系 · 窑埠听潮人</span>
+          <h3>青釉</h3>
+          <p>尾鳍薄而半透，日光穿过后会在礁石上投出冷青色的网。青釉负责窑埠流出的每一片纹样，说话很慢，理由是「快语会让釉色起橘皮」。她对火的耐受度最高，也因此成了唯一能在窑口外侧长时停留的鲛人内人。</p>
+          <div class="faq-note">习惯用尾鳍尖点水计数，数到第七下才开口。</div>
+        </div>
+      </article>
+      <article class="person">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="all瓷当瓷是鲛人角色档案：白瓷系鲛人，鳞片呈乳白微光质感" loading="lazy" width="800" height="800">
+        <div class="person-body">
+          <span class="person-role">白瓷系 · 沉窑巡游人</span>
+          <h3>素釉</h3>
+          <p>鳞片几乎不着色，在暗处会显得像一层薄雾。素釉常年巡游中潮带，替沉窑里的残器做编号。她记得所有器物的位置，却刻意不记名字，理由是「名字一出口，器物就会被认领，被认领就再也回不到沉窑」。</p>
+          <div class="faq-note">出场常伴随一件未完成的素坯，尾鳍末端有旧裂。</div>
+        </div>
+      </article>
+      <article class="person">
+        <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=800&q=70" alt="all瓷当瓷是鲛人角色档案：彩绘系鲛人，鳞片呈釉下彩纹样" loading="lazy" width="800" height="800">
+        <div class="person-body">
+          <span class="person-role">彩绘系 · 无光渊守望者</span>
+          <h3>斗彩</h3>
+          <p>鳞色浓烈，在无光渊里是唯一还带颜色的存在，也因此被其他鲛人视作「不合宜的显眼」。斗彩主管深潮带的记录工作，靠尾鳍拍击的节奏把听见的句子转成节拍。她是最沉默的角色，企划里绝大多数事件由她传述，却从不由她发起。</p>
+          <div class="faq-note">在无光渊里，她两侧的鳞会自行收紧，用来防寒。</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WORKS -->
+<section class="section" id="works" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">同人作品</span>
+      <h2>作品库：可按标签筛选</h2>
+      <p>以下条目均为企划公开档案，可按主题标签过滤，也可用关键词检索标题与简介。点赞与收藏会即时反映在当前页面上，方便标记想重读的篇目。</p>
+    </div>
+
+    <div class="filter-bar">
+      <div class="search-box">
+        <input type="search" id="workSearch" placeholder="搜索作品标题或简介，如：沉窑、开片、潮市" aria-label="搜索同人作品">
+      </div>
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="设定" aria-pressed="false">设定</button>
+      <button class="chip" data-filter="剧情" aria-pressed="false">剧情</button>
+      <button class="chip" data-filter="考据" aria-pressed="false">考据</button>
+      <button class="chip" data-filter="图文" aria-pressed="false">图文</button>
+    </div>
+    <p class="search-hint" id="searchHint">当前显示 8 篇作品。</p>
+
+    <div class="works" id="workList">
+      <article class="work" data-cats="设定">
+        <span class="work-tag">设定</span>
+        <h3>《鲛人瓷体九则》</h3>
+        <p>把瓷人鲛人的身体结构拆成九项：鳞釉同质、鳃位与窑口对应、失水后釉面回缩的极限时间等。all瓷当瓷是鲛人企划的入门必读，也是后续所有剧情冲突的物理基础。</p>
+        <div class="work-actions">
+          <button class="like-btn" type="button" aria-pressed="false">♡ <span>128</span></button>
+          <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="work" data-cats="剧情">
+        <span class="work-tag">剧情</span>
+        <h3>《沉窑的第七个潮汐》</h3>
+        <p>素釉在沉窑巡游时发现一件仍在缓慢裂开的旧瓷，裂声与心跳同频。她必须在涨潮前决定，是把它带回窑埠登记，还是留在原地让它自己合上。全篇没有对话，只有尾鳍拍水的节奏。</p>
+        <div class="work-actions">
+          <button class="like-btn" type="button" aria-pressed="false">♡ <span>214</span></button>
+          <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="work" data-cats="考据">
+        <span class="work-tag">考据</span>
+        <h3>《开片走向与旧伤分布》</h3>
+        <p>以十二件残器为例，比对釉面开片走向与鲛人尾鳍旧伤位置的对应关系，提出「伤在釉先」的假说，并附上手绘对照表。适合想为原创角色设计纹路的创作者参考。</p>
+        <div class="work-actions">
+          <button class="like-btn" type="button" aria-pressed="false">♡ <span>96</span></button>
+          <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="work" data-cats="图文">
+        <span class="work-tag">图文</span>
+        <h3>《窑埠潮市一览》</h3>
+        <p>八张连续插画还原潮市开张的整日流程：凌晨搬瓷、晨间辨纹、午间议价、入夜熄灯。青釉在图中只出现背影，企划以此暗示听潮人从不正面迎客的旧规。</p>
+        <div class="work-actions">
+          <button class="like-btn" type="button" aria-pressed="false">♡ <span>173</span></button>
+          <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="work" data-cats="剧情 图文">
+        <span class="work-tag">剧情 · 图文</span>
+        <h3>《无光渊的节拍》</h3>
+        <p>斗彩在深潮带传递一条消息，用尾鳍拍出一段断续的节拍。全篇由节拍转写而成，读者需自行断句。结尾处节拍停下，留下三次极轻的触碰，是企划中已知最隐晦的告别。</p>
+        <div class="work-actions">
+          <button class="like-btn" type="button" aria-pressed="false">♡ <span>241</span></button>
+          <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="work" data-cats="设定 考据">
+        <span class="work-tag">设定 · 考据</span>
+        <h3>《三潮分层与迁徙规则》</h3>
+        <p>解释鲛人为何在不同潮带之间迁徙，以及「越火者越少」的社会后果。文中列出一份传统历法表，标明窑埠开窑、沉窑封闭、无光渊禁声的具体节令。</p>
+        <div class="work-actions">
+          <button class="like-btn" type="button" aria-pressed="false">♡ <span>84</span></button>
+          <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="work" data-cats="剧情">
+        <span class="work-tag">剧情</span>
+        <h3>《听见火的那一夜》</h3>
+        <p>青釉在窑口外守了一整夜，第一次听见炉内爆裂声而不退缩。天亮时她把耳朵贴在冷却的窑身上，说了一句只有七个字的话。all瓷当瓷是鲛人企划中，这是唯一正面描写鲛人主动靠近火的作品。</p>
+        <div class="work-actions">
+          <button class="like-btn" type="button" aria-pressed="false">♡ <span>158</span></button>
+          <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="work" data-cats="图文">
+        <span class="work-tag">图文</span>
+        <h3>《素釉的巡游路线图》</h3>
+        <p>一张横跨中潮带的路线图，标注了三十七处沉窑位置与九处已封存点。图例用不同灰度区分瓷器完整度，边缘留白处写满素釉的编号备注。</p>
+        <div class="work-actions">
+          <button class="like-btn" type="button" aria-pressed="false">♡ <span>112</span></button>
+          <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的作品，试试「沉窑」「开片」「潮市」等关键词，或切换回「全部」标签。</p>
+    </div>
+
+    <div class="toolbar">
+      <button class="tool-btn" id="copyLink">🔗 复制页面链接</button>
+      <button class="tool-btn" id="shareBtn">↗ 分享给同好</button>
+      <button class="tool-btn" id="favAll">☆ 一键收藏全部</button>
+    </div>
+  </div>
+</section>
+
+<!-- CHRONICLE -->
+<section class="section" id="chronicle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">编年记事</span>
+      <h2>企划大事记与近期动态</h2>
+      <p>记录 all瓷当瓷是鲛人 企划从设定雏形到成册档案的关键节点，按时间倒序排列，便于新读者快速把握现状。</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <span>2026 · 12</span>
+        <h3>《沉窑的第七个潮汐》修订版上线</h3>
+        <p>全篇补入素釉的编号备注，并调整了结尾节奏。修订说明指出，原版的结尾过快，未能让裂声与心跳的对应关系成立，这一留白是本次修订的主要目的。</p>
+      </div>
+      <div class="timeline-item">
+        <span>2026 · 10</span>
+        <h3>三潮分层考据集结册</h3>
+        <p>把散落在讨论区的地理与迁徙条目统一整理为《三潮分层与迁徙规则》，补齐历法表，并首次给出无光渊禁声期的准确长度。</p>
+      </div>
+      <div class="timeline-item">
+        <span>2026 · 08</span>
+        <h3>窑埠潮市系列插画完成</h3>
+        <p>八张连续插画交付，确立了企划后续视觉基准：冷青为主调、暖橙只出现在窑口与灯火两处。该基准至今未被打破。</p>
+      </div>
+      <div class="timeline-item">
+        <span>2026 · 06</span>
+        <h3>「当瓷是鲛人」命题公开</h3>
+        <p>企划首次公开核心命题与三位核心瓷人鲛人的姓名，同时开放投稿入口。首月收到设定与剧情类来稿三十余篇。</p>
+      </div>
+      <div class="timeline-item">
+        <span>2026 · 04</span>
+        <h3>设定雏形完成</h3>
+        <p>确立了釉与鳞同构、窑火与海潮对冲两条基础规则，并确定人物排序方式为「与火的接触距离」，而非传统的强弱排序。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">常见问答</span>
+      <h2>新读者最常问的六件事</h2>
+      <p>点击任意问题展开答案。若仍有疑问，可在下方留言区说明，企划编辑会集中回复。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span>all瓷当瓷是鲛人这个设定到底是什么意思？</span><span class="mark">+</span></button>
+        <div class="faq-a">它是一套以国拟瓷人为主体的鲛人化二次创作设定：瓷的相关角色统一采用鲛人族群的身份，继承鳞片、尾鳍、水下呼吸与长寿命等生理特征，同时保留瓷器的釉面、开片、窑火记忆等属性。两组属性并不互补，而是互为约束，故事就发生在这些约束之间。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span>没看过原作，直接读这些作品会不会看不懂？</span><span class="mark">+</span></button>
+        <div class="faq-a">可以直接读。企划开场有独立的设定速览，从三潮分层、窑埠礼俗到六项基础规则都做了完整铺垫，不依赖任何前置知识。建议先读《鲛人瓷体九则》，再进入剧情篇，理解成本最低。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span>为什么瓷人要怕火？不怕火不就更强了吗？</span><span class="mark">+</span></button>
+        <div class="faq-a">因为企划想保留瓷的本质：它经历过火，但不属于火。鲛人身份让瓷重新回到水中，于是「曾经被烧过」和「现在惧火」同时成立，这种分裂感正是人物张力的来源。如果把怕火抹掉，釉与鳞的对照关系也就消失了。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span>我可以投稿自己的设定或插画吗？</span><span class="mark">+</span></button>
+        <div class="faq-a">可以。企划长期开放投稿入口，图文、设定、考据与广播剧脚本均可提交。投稿时请注明所属标签与涉及角色，编辑会在七个工作日内反馈排期与修改建议。涉及核心人物改名或修改基础规则的部分，需要单独沟通。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span>作品库里的点赞和收藏会保存吗？</span><span class="mark">+</span></button>
+        <div class="faq-a">当前页面的点赞与收藏是即时的前端状态反馈，用于标记阅读偏好，刷新后不会保留。若需要长期记录，建议使用页面工具栏的复制链接功能，把地址留在自己的收藏夹或文档中。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span>企划会出版纸质本吗？</span><span class="mark">+</span></button>
+        <div class="faq-a">目前所有内容以网页档案与公开图示形式维护，暂不做纸质出版。若后续筹备限定印刷，会优先在本书页公告中说明册数、开本与收录范围，不会另行在其他渠道悄悄开放。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="section" id="join">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">入海方式</span>
+      <h2>如何参与这场瓷人鲛人企划</h2>
+      <p>企划欢迎三种参与：读、写、考。读是为了找到自己想站的那片潮带，写是把人物从沉窑里捞出来晾晒，考是为所有想象补上可验证的细节。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <h3>先读一遍设定</h3>
+        <p>从《鲛人瓷体九则》与《三潮分层与迁徙规则》入手，把釉与鳞的对照关系、窑火与海潮的对冲规则记牢。这两条是后续所有情节的地基，跳过去会看不懂冲突从何而来。</p>
+      </article>
+      <article class="card">
+        <h3>再挑一位角色入手</h3>
+        <p>青釉代表靠近火的代价，素釉代表回避记忆的后果，斗彩代表深处的沉默如何被听见。选一位作为切入点，故事就不会散。all瓷当瓷是鲛人的叙事重心始终在「人如何与自己的材质相处」。</p>
+      </article>
+      <article class="card">
+        <h3>最后把想象写下来</h3>
+        <p>不必追求完整，一个细节就够：一片开片的走向、一次听错节拍的潮市、一句没被刻上铭文的釉色说明。企划的档案从不要求宏大，只要求准确——准确的东西自然会连成世界。</p>
+      </article>
+    </div>
+    <div class="toolbar">
+      <button class="tool-btn" id="copyLink2">🔗 复制本页链接</button>
+      <button class="tool-btn" id="favAll2">☆ 收藏全部作品</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>all瓷当瓷是鲛人</h3>
+        <p>以国拟瓷人鲛人为核心的古风奇幻同人企划，长期维护角色设定、海域世界观与同人作品档案。所有条目均以可推演、可续写为标准整理，欢迎同好参与。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">企划缘起</a></li>
+          <li><a href="#world">鲛人海域</a></li>
+          <li><a href="#people">瓷人档案</a></li>
+          <li><a href="#works">同人作品</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>栏目索引</h3>
+        <ul>
+          <li><a href="#chronicle">编年记事</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">入海方式</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>all瓷当瓷是鲛人</li>
+          <li>国拟瓷人鲛人设定</li>
+          <li>瓷人同人作品合集</li>
+          <li>鲛人古风奇幻世界观</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 all瓷当瓷是鲛人 企划 · 内容为虚构设定，仅供同人创作交流</span>
+      <span>最近更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 2. 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncNav(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      if(i === idx) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* 3. FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', String(open));
+  });
+
+  /* 4. 标签筛选 + 搜索过滤（前端真实过滤） */
+  var workList = document.getElementById('workList');
+  var works = Array.prototype.slice.call(workList.querySelectorAll('.work'));
+  var hint = document.getElementById('searchHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('workSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    works.forEach(function(w){
+      var cats = w.getAttribute('data-cats') || '';
+      var matchCat = (currentFilter === 'all') || cats.indexOf(currentFilter) > -1;
+      var text = (w.textContent || '').toLowerCase();
+      var matchQ = q === '' || text.indexOf(q) > -1;
+      var ok = matchCat && matchQ;
+      w.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    hint.textContent = '当前显示 ' + shown + ' 篇作品。';
+    emptyTip.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      currentFilter = chip.getAttribute('data-filter');
+      chips.forEach(function(c){
+        c.setAttribute('aria-pressed', String(c === chip));
+      });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 5. 点赞数字变化 */
+  workList.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var span = like.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      var on = like.classList.toggle('liked');
+      span.textContent = on ? (n + 1) : (n - 1);
+      like.setAttribute('aria-pressed', String(on));
+      like.firstChild.textContent = on ? '♥ ' : '♡ ';
+      return;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      var on2 = fav.classList.toggle('faved');
+      fav.textContent = on2 ? '★ 已收藏' : '☆ 收藏';
+      fav.setAttribute('aria-pressed', String(on2));
+      toast(on2 ? '已收藏该作品' : '已取消收藏');
+    }
+  });
+
+  /* 6. 一键收藏全部 */
+  function favAll(){
+    works.forEach(function(w){
+      if(w.style.display === 'none') return;
+      var fav = w.querySelector('.fav-btn');
+      if(fav && !fav.classList.contains('faved')){
+        fav.classList.add('faved');
+        fav.textContent = '★ 已收藏';
+        fav.setAttribute('aria-pressed','true');
+      }
+    });
+    toast('已收藏当前显示的全部作品');
+  }
+  document.getElementById('favAll').addEventListener('click', favAll);
+  document.getElementById('favAll2').addEventListener('click', favAll);
+
+  /* 7. 复制链接 Toast */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，可分享给同好');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制，可分享给同好'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+  document.getElementById('copyLink2').addEventListener('click', copyLink);
+
+  /* 8. 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: 'all瓷当瓷是鲛人企划：鲛人设定、角色档案与同人作品合集',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      toast('已准备分享文案：all瓷当瓷是鲛人企划，欢迎同好入海');
+    }
+  });
+
+  /* 9. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
